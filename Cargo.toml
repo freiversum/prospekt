@@ -4,7 +4,7 @@ description = "Deterministic procedural backgrounds and wallpapers drawn with Ca
 version = "0.6.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-repository = "https://github.com/linuxundich/prospekt"
+repository = "https://github.com/freiversum/prospekt"
 
 [dependencies]
 cairo-rs = "0.22"

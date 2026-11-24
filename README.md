@@ -6,7 +6,7 @@
   A small Rust library that draws calm, abstract backgrounds with Cairo: layered paper,
   concentric arcs, silk ribbons, folded planes, line bundles, soft mist, paper-cut contours, organic blobs, mesh gradients, low-poly facets, Bauhaus geometry, a quiet style for brand colors and classic waves.
   It is the generator behind Kulisse (a wallpaper app, not public yet)
-  and <a href="https://github.com/linuxundich/ScreenForge">ScreenForge</a> (screenshot compositions).
+  and <a href="https://github.com/freiversum/ScreenForge">ScreenForge</a> (screenshot compositions).
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ A `GeneratedBackground` holds only inputs: a seed, a style, a palette and a hand
 
 ```toml
 [dependencies]
-prospekt = { git = "https://github.com/linuxundich/prospekt", tag = "v0.6.0" }
+prospekt = { git = "https://github.com/freiversum/prospekt", tag = "v0.6.0" }
 ```
 
 ```rust

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The repository moved to the freiversum organization: https://github.com/freiversum/prospekt. Old `github.com/linuxundich/prospekt` links and clone URLs redirect.
+
 ## [0.6.0] - 2026-11-19
 
 ### Added
