@@ -9,3 +9,8 @@
 - [x] GitHub Actions running the golden test on every push (passes on Ubuntu 24.04's older Cairo and Pixman too)
 - [ ] crates.io and docs.rs, once the API has settled
 - [ ] Mesh renders visibly differently on Ubuntu 26.04 (Cairo 1.18.4; all nine golden lines, block colors up to 176 steps off), while Arch (Cairo 1.18.6) and Ubuntu 24.04 (1.18.0) match. Find the cause before moving CI off `ubuntu-24.04`
+
+## GitHub presentation
+
+- [ ] Social preview image with the next update: a sample render from the generator, 1280×640 PNG (2:1), under 1 MB, keep text and key content in the centre with ~40 px margin. Keep the source in the repo (`docs/social-preview.png`). Upload by hand under *Settings* | *General* | *Social preview* (there is no API for it). GitHub shows it on topic pages (github.com/topics/…), in Explore, and as the link card on Mastodon, Bluesky and in chats.
+- [ ] Add topics in the *About* box (e.g. `linux`, `gnome`, `gtk4`, `libadwaita`, `rust` – whatever fits); without topics the repository does not appear on any topic page.
